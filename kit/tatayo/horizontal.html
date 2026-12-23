@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TATAYO · Horizontal · cámara + placa · RYCERZ</title><style>
+@font-face{font-family:Anton;src:url(../_comun/anton.woff2) format('woff2')}
+:root{--c:#45C8FF;--n:#061A38;--v:#802EFF;--w:#F5F5F7}
+*{box-sizing:border-box}html,body{margin:0;background:transparent;overflow:hidden}
+#s{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;font-family:'Segoe UI',Arial,sans-serif;color:var(--w);overflow:hidden}
+.ab{position:absolute}
+.nm{font-family:Anton,Impact,sans-serif;line-height:.86;padding-bottom:.12em;letter-spacing:.01em;white-space:nowrap;background:linear-gradient(180deg,#fff 0%,#fff 30%,var(--c) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}
+.brk{background:
+ linear-gradient(var(--c),var(--c)) 0 0/46px 5px no-repeat,linear-gradient(var(--c),var(--c)) 0 0/5px 46px no-repeat,
+ linear-gradient(var(--c),var(--c)) 100% 0/46px 5px no-repeat,linear-gradient(var(--c),var(--c)) 100% 0/5px 46px no-repeat,
+ linear-gradient(var(--c),var(--c)) 0 100%/46px 5px no-repeat,linear-gradient(var(--c),var(--c)) 0 100%/5px 46px no-repeat,
+ linear-gradient(var(--c),var(--c)) 100% 100%/46px 5px no-repeat,linear-gradient(var(--c),var(--c)) 100% 100%/5px 46px no-repeat;
+ outline:2px solid rgba(245,247,247,.16);outline-offset:-2px;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--c) 60%,transparent))}
+.red{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--w)}
+.red svg{color:var(--c);flex:none}
+.rot{position:relative}.rot>div{position:absolute;left:0;top:0;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}.rot>div.on{opacity:1;transform:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:15px;color:#cfd3e6}
+.logo img{width:34px;height:34px}
+.ph{background:repeating-linear-gradient(135deg,#0b1430 0 22px,#0e1a3c 22px 44px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#9fb0d8;font:700 30px 'Segoe UI';letter-spacing:.08em;text-align:center}
+.ph small{font-size:20px;font-weight:600;color:#6f80aa;letter-spacing:.04em}
+.mote{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c);opacity:0;animation:sube linear infinite}
+@keyframes sube{0%{transform:translateY(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-520px);opacity:0}}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.09) translate(-14px,-10px)}}
+@keyframes brillo{0%,100%{filter:drop-shadow(0 6px 18px rgba(0,0,0,.55)) brightness(1)}50%{filter:drop-shadow(0 6px 18px rgba(0,0,0,.55)) brightness(1.12)}}
+</style></head><body><div id="s"><div data-guia class="ab ph" style="inset:0;font-size:44px">CAPTURA DEL JUEGO A PANTALLA COMPLETA<small>1920 × 1080 · el overlay va encima</small></div><div data-guia class="ab" style="left:1640px;top:24px;width:256px;height:300px;border:3px dashed rgba(255,200,60,.8);background:rgba(255,200,60,.08);font:700 20px Segoe UI;color:#ffd36b;padding:8px">HUD · Mapa y tormenta</div><div data-guia class="ab" style="left:30px;top:930px;width:520px;height:120px;border:3px dashed rgba(255,200,60,.8);background:rgba(255,200,60,.08);font:700 20px Segoe UI;color:#ffd36b;padding:8px">HUD · Vida y escudo</div><div data-guia class="ab" style="left:1320px;top:925px;width:575px;height:135px;border:3px dashed rgba(255,200,60,.8);background:rgba(255,200,60,.08);font:700 20px Segoe UI;color:#ffd36b;padding:8px">HUD · Inventario</div><div data-guia class="ab" style="left:30px;top:560px;width:480px;height:170px;border:3px dashed rgba(255,200,60,.8);background:rgba(255,200,60,.08);font:700 20px Segoe UI;color:#ffd36b;padding:8px">HUD · Muertes</div><div data-guia class="ab ph" style="left:24px;top:24px;width:400px;height:225px;font-size:24px">CÁMARA<small>400 × 225 · x 24 · y 24</small></div><div class="ab brk" style="left:24px;top:24px;width:400px;height:225px"></div><div class="ab" style="left:24px;top:257px;width:400px;height:96px;overflow:hidden;background:linear-gradient(100deg,rgba(6,26,56,.95),rgba(6,26,56,.82) 62%,color-mix(in srgb,var(--c) 45%,transparent));border-left:5px solid var(--c)"><img class="ab" src="skin.png" style="right:-14px;top:-12px;height:300px"><div class="ab nm" data-fit="250" style="left:16px;top:10px;font-size:52px">TATAYO</div><div class="ab" style="left:17px;top:64px"><div class="rot"><div class="red" style="font-size:18px"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.7 4 3.9v3.1c-1.5.1-2.8-.4-4-1.2v6.1c0 3.5-2.6 6-6 6S4.6 18.4 4.6 15c0-3.6 3-6.2 6.6-5.8v3.2c-1.7-.4-3.4.8-3.4 2.6 0 1.5 1.2 2.7 2.8 2.7 1.7 0 2.9-1.2 2.9-3.1V3h3.1z"/></svg><span>@tatayon1</span></div></div></div></div><div class="ab logo" style="left:24px;top:361px;font-size:12px"><img src="../_comun/logo.png" style="width:26px;height:26px">RYCERZ eSports</div><div data-panel class="ab" style="left:720px;top:940px;width:480px;height:124px;overflow:hidden"><iframe src="oficial-panel.html" scrolling="no" style="border:0;width:960px;height:248px;transform:scale(0.5);transform-origin:0 0;background:transparent" allowtransparency="true"></iframe></div><div data-guia class="ab" style="left:720px;top:910px;font:700 20px Segoe UI;color:#cbbfff">PANEL OFICIAL · 480 × 124</div></div>
+<script>
+(function(){var s=document.getElementById('s'),W=1920,H=1080;function f(){var k=Math.min(innerWidth/W,innerHeight/H);s.style.transform='translate('+((innerWidth-W*k)/2)+'px,'+((innerHeight-H*k)/2)+'px) scale('+k+')';}addEventListener('resize',f);f();
+var q=new URLSearchParams(location.search);document.querySelectorAll('[data-guia]').forEach(function(e){e.style.display=q.get('guia')?'':'none'});
+document.querySelectorAll('[data-panel]').forEach(function(e){if(q.get('panel')==='0')e.style.display='none'});
+document.querySelectorAll('[data-zonas]').forEach(function(e){e.style.display=q.get('zonas')?'':'none'});
+document.querySelectorAll('[data-tiktok]').forEach(function(e){e.style.display=q.get('tiktok')?'':'none'});
+document.querySelectorAll('[data-fit]').forEach(function(e){var w=+e.dataset.fit,fs=parseFloat(getComputedStyle(e).fontSize);(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){var r=e.scrollWidth;if(r>w)e.style.fontSize=(fs*w/r)+'px';});});
+document.querySelectorAll('.rot').forEach(function(r){var it=r.children,i=0;if(!it.length)return;it[0].classList.add('on');if(it.length<2)return;setInterval(function(){it[i].classList.remove('on');i=(i+1)%it.length;it[i].classList.add('on');},5000);});
+document.querySelectorAll('[data-motas]').forEach(function(b){var n=+b.dataset.motas,W2=b.offsetWidth,H2=b.offsetHeight;for(var i=0;i<n;i++){var m=document.createElement('i');m.className='mote';m.style.left=(Math.random()*W2)+'px';m.style.top=(H2*0.35+Math.random()*H2*0.65)+'px';m.style.animationDuration=(7+Math.random()*7)+'s';m.style.animationDelay=(-Math.random()*14)+'s';b.appendChild(m);}});
+})();
+</script></body></html>
